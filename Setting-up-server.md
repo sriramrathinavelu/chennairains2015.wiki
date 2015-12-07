@@ -97,3 +97,10 @@ Successfully added user: {
 </pre>
 
 Use this command to create a new user called SATadmin in mongodb. django will connect with mongo db using this user
+
+### Start collecting tweets into the database
+
+<pre>
+cd twitterstream-to-mongodb-master/src
+python twitterstreamtomongodb.py --oauth=oauth-example.json --server=localhost --port=27017 --database=ChennaiRains --dbauth=dbauth.json --track=terms-example.txt
+</pre>
